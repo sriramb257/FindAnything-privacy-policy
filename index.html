@@ -10,12 +10,13 @@
   h2 { font-size: 1.15rem; margin-top: 2rem; }
   .muted { color: #5b6472; }
   li { margin: 0.3rem 0; }
-  @media (prefers-color-scheme: dark) { body { background: #0f1115; color: #e6e8eb; } .muted { color: #9aa3af; } }
+  a { color: #1a56db; }
+  @media (prefers-color-scheme: dark) { body { background: #0f1115; color: #e6e8eb; } .muted { color: #9aa3af; } a { color: #8ab4ff; } }
 </style>
 </head>
 <body>
 <h1>Privacy Policy</h1>
-<p class="muted">Smart File Manager (package com.ram.findanything) · Last updated: 29 November 2026</p>
+<p class="muted">Smart File Manager (package com.ram.findanything) · Last updated: 4 December 2026</p>
 
 <p><strong>Short version: Smart File Manager does not collect, upload or share any of your data.</strong>
 Nothing is ever sent to us or to any server. The only time files leave your phone is when you use
@@ -60,8 +61,12 @@ Wi-Fi transfer to send them to your own computer or phone on your own Wi-Fi.</p>
   <li><strong>Foreground service:</strong> lets the app finish making your files searchable after you switch
       to another app, and keeps Wi-Fi transfer running while you share, each with a notification and a
       button to stop. The reading happens on your phone; nothing is uploaded.</li>
-  <li><strong>Internet / network:</strong> used only by Wi-Fi transfer, to let your own devices on the same
-      Wi-Fi connect to your phone while you have it turned on. The app does not connect to any server.</li>
+  <li><strong>Internet / network:</strong> used for one thing only. Wi-Fi transfer lets your own devices on the
+      same Wi-Fi connect to your phone while you have it turned on. The app never connects to any server of ours or of anyone else, and sends no data about
+      you anywhere.</li>
+  <li><strong>Shizuku (optional):</strong> on Android 11 and newer, if you install the separate Shizuku app
+      and allow it, Smart File Manager uses it only to open the Android/data and Android/obb folders.
+      Nothing is sent anywhere.</li>
   <li><strong>See installed apps:</strong> the list of apps with a home-screen icon, for the Installed apps
       screen described above. The app does not ask for the list of every app on the phone.</li>
   <li><strong>Request to uninstall apps:</strong> lets the Installed apps screen open Android's own
